@@ -2,8 +2,7 @@
 //
 // A port of Jake Gutierrez's LaTeX resume template
 // (https://github.com/jakegut/resume, MIT), itself based on
-// https://github.com/sb2nov/resume (MIT). Repository layout follows
-// jskherman's jsk-lecnotes (https://github.com/jskherman/jsk-lecnotes).
+// https://github.com/sb2nov/resume (MIT).
 //
 // Usage:
 //

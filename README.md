@@ -77,6 +77,5 @@ Use parentheses for `subheading`: Typst only attaches trailing `[..]` blocks on 
 ## Credits
 
 - Layout and sample content: [jakegut/resume](https://github.com/jakegut/resume) by Jake Gutierrez (MIT), which is based on [sb2nov/resume](https://github.com/sb2nov/resume) by Sourabh Bajaj (MIT).
-- Repository layout (`lib.typ` + `example.typ`): [jskherman/jsk-lecnotes](https://github.com/jskherman/jsk-lecnotes) by jskherman (Apache-2.0).
 
 MIT licensed; see [LICENSE](LICENSE).
